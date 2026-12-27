@@ -9,7 +9,7 @@
 <h3 align="center">High-Performance HTTP/1.1 Server for the BEAM</h3>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/awksedgreep/rocket.svg" alt="License"></a>
+  <a href="LICENSE"><img src="https://raw.githubusercontent.com/awksedgreep/rocket/main/docs/badges/license.svg" alt="License"></a>
 </p>
 
 ---
