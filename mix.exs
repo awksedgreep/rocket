@@ -43,7 +43,7 @@ defmodule Rocket.MixProject do
 
   defp package do
     [
-      maintainers: ["Matthew Cotner"],
+      maintainers: ["Mark Cotner"],
       licenses: ["MIT"],
       links: %{"GitHub" => @source_url},
       files: ~w(lib c_src Makefile mix.exs README.md LICENSE .formatter.exs)
